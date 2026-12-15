@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.nickrodas95_ctrl.twa",
+        "sha256_cert_fingerprints": ["91:E5:B7:B0:68:69:7C:78:18:A3:47:41:60:33:FB:75:B7:D8:31:0C:CA:98:24:BA:7C:40:E8:E6:D7:10:4B:69"]
+      }
+    }]
